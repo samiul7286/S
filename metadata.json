@@ -1,0 +1,6 @@
+
+{
+  "name": "FinanceFlow",
+  "description": "A clean, mobile-first personal finance tracker with offline storage and AI-powered spending insights.",
+  "requestFramePermissions": ["camera"]
+}
